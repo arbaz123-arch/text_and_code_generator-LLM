@@ -5,7 +5,7 @@ from google.genai import types
 # Load Gemini API key
 api_key = st.secrets["GEMINI_API_KEY"]
 
-# Create Gemini client
+# Create Geminmlit i client
 client = genai.Client(api_key=api_key)
 
 st.title("LLM Generator (Code + Text) - Gemini Free API")
